@@ -1,3 +1,3 @@
 # cs361-main-program
-First Test commit
+First test commit
 Second Test commit
